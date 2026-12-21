@@ -104,7 +104,7 @@ def main():
         offset += limit
         time.sleep(1)
 
-    print(f"[✓] Sync complete! Saved {total_saved} new accepted submissions.")
+    print(f"[OK] Sync complete! Saved {total_saved} new accepted submissions.")
 
 if __name__ == "__main__":
     main()
